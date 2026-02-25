@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Social Security Administration – Statement Ready</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 30px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      color: #000;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 10px;
+    }
+    .header img {
+      width: 56px;
+      height: auto;
+    }
+    .header-title {
+      font-size: 18px;
+      font-weight: bold;
+    }
+    .header-subtitle {
+      font-size: 12px;
+      color: #555;
+    }
+    hr {
+      border: none;
+      border-top: 2px solid #005ea2;
+      margin: 15px 0;
+    }
+    p {
+      line-height: 1.6;
+      font-size: 14px;
+      margin: 0 0 12px;
+    }
+    .button {
+      display: inline-block;
+      background: #005ea2;
+      color: #fff;
+      font-weight: bold;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 4px;
+      margin: 25px 0;
+    }
+    .text-center {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="https://cdn.brandfetch.io/idfK9l4D2l/theme/light/logo.svg?c=1dxbfHSJFAPEGdCLU4o5B" alt="SSA Logo">
+      <div>
+        <div class="header-title">Social Security Administration</div>
+        <div class="header-subtitle">Official Notification</div>
+      </div>
+    </div>
+
+    <hr>
+
+    <p><strong>Date:</strong> January 30, 2026<br>
+       <strong>Reference ID:</strong> SSA-2026-29-8382423</p>
+
+    <p>Your updated Social Security statement is now available. You may view or download it using the link below.</p>
+
+    <div class="text-center">
+      <a href="google.com" class="button">View Statement</a>
+    </div>
+  </div>
+</body>
+</html>
